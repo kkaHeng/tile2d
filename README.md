@@ -232,7 +232,7 @@ tileView.updateAll(); // 全部（等价于在原地重新执行一次 seek）
 
 ## 许可证
 
-本项目采用 [MIT License](LICENSE) 开源协议。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 协议。该协议保留 MIT 协议的主要授权条款，但明确排除 Anthropic 及其关联方、相关模型与爬虫的使用授权。
 
 ---
 

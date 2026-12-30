@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 阿恒
+ *
+ * SPDX-License-Identifier: LicenseRef-MITNC-1.0
+ */
+
 package com.ahheng.tile2d.dimen;
 
 // 瓦片尺寸提供器接口

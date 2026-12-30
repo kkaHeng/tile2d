@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 阿恒
+ *
+ * SPDX-License-Identifier: LicenseRef-MITNC-1.0
+ */
+
 package com.ahheng.tile2d.util.longqueue;
 
 // 基于 fastutil 循环数组的 long 先进先出队列默认实现

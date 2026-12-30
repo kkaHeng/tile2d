@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 阿恒
+ *
+ * SPDX-License-Identifier: LicenseRef-MITNC-1.0
+ */
+
 package com.ahheng.tile2d.util.intmap;
 
 // 基于 fastutil 开地址法(open addressing)的 int->V 哈希表默认实现

@@ -232,7 +232,7 @@ Create/reuse → Bind → Prefetch (optional) → Enter viewport → Leave viewp
 
 ## License
 
-This project is released under the [MIT License](LICENSE).
+This project is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). It grants MIT-style permissions while explicitly excluding Anthropic, PBC, its affiliates, and its models and crawlers.
 
 ---
 

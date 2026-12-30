@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 阿恒
+ *
+ * SPDX-License-Identifier: LicenseRef-MITNC-1.0
+ */
+
 package com.ahheng.tile2d.widget.layout;
 
 import android.content.Context;
